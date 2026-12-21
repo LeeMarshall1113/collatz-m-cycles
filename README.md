@@ -8,6 +8,8 @@ an earlier version of the theorem also assumed Rhin's bound and is kept). A furt
 m <= 133 is **computed, with every table value computed by two independent codes and every m checked by two
 independent chain implementations, but not formally verified**.
 
+Q. Gu reports an improved bound in the preprint [“Nontrivial Collatz cycles have at least 170 local minima”](https://doi.org/10.5281/zenodo.25225225) (15 Dec 2026; not checked by us).
+
 ## The theorem
 
 Headline result, with Barina's verification as the only hypothesis (no `RhinBound`):
