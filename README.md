@@ -225,6 +225,11 @@ Commit history: `d189594` is the only upstream commit; later commits are ours. T
 | `METHOD.md` | the mathematics, and what is formalised |
 | `AXIOM_AUDIT.txt` | recorded output of the axiom checks for m <= 111 |
 
+---
+
+> *"Be not wise in thy own conceit."*
+> — Proverbs 3:7 (Douay-Rheims)
+
 ## License
 
 Apache License 2.0 (`LICENSE`); see `NOTICE` for copyright and a statement of changes.
